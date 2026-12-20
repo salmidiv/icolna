@@ -2,11 +2,13 @@
   "v": 1,
   "kind": "SALMI-STOP-LIST",
   "app_id": "JYJ7VFEB",
-  "serial": 1797762359,
-  "issued_at": "2026-12-20T11:25:59.062618700+01:00",
+  "serial": 1797763596,
+  "issued_at": "2026-12-20T11:46:36.960105100+01:00",
   "report_url": "https://script.google.com/macros/s/AKfycbwIqGlzOiHhh3rcofCfs0_2lJvBErOAZN_irnm-XMnLHzNsFyc-j9O02ixDBs1ttGW48w/exec",
   "report_key": "c479ddcbb1266ae308e4adcd7b5cb9847154e07689276891efb2b1391a66aa44",
-  "devices": [],
+  "devices": [
+    "39abcb95310c77b9c74dbf0f7ffc1e3fbf9647d7037e9f13b73c6955cbc9d044"
+  ],
   "key_id": "042781944a903935",
-  "sig": "HZ69T1kTAawnDs5IMJr4yiGXh+dol4+VV/cfF8sz4ci6S4pjD4CvfpKy80WSHAvg2RY/4L3MlZQS7+JfCCJTDg=="
+  "sig": "fOpLWZHpExQmuhKFjJPpjugt+UkYWGoxQ0SWBS8EOcCmsRduvRSoYHPGJl7nkul7ZWQFqyop55RrHSPIg1suCw=="
 }
